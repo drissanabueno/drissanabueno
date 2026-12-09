@@ -39,12 +39,19 @@ Site institucional que desenvolvi para a consultoria peoople, multi-idioma (PT/E
 
 Estruturei, para uma consultoria de recrutamento, uma operação de prospecção B2B assistida por agentes de IA: pesquisa e qualificação automatizadas, integração com CRM (HubSpot) e rotinas diárias agendadas, sempre com revisão humana antes de qualquer contato.
 
-## 🎓 Projeto aberto da faculdade
+## 🎓 Projetos abertos da faculdade
 
 ### [Primeira Porta](https://drissanabueno.github.io/exercicios-front-end/primeira-porta/)
 Site de uma ONG fictícia de empregabilidade tech inclusiva, feito ao longo das quatro experiências práticas de Front-end da Universidade Positivo, sem framework. Começou como três páginas em HTML semântico e terminou como uma SPA com roteamento por hash, validação de formulário, localStorage, modo escuro e menu acessível, publicada no GitHub Pages. O repositório tem o histórico inteiro: GitFlow, pull requests, releases e os relatórios do Lighthouse.
 
-`HTML` `CSS` `JavaScript` · [código aberto](https://github.com/drissanabueno/exercicios-front-end) · acessibilidade 100 no Lighthouse
+Depois escrevi os cenários de teste em Gherkin e automatizei com Playwright: 32 testes de tela do formulário de cadastro, em computador e em celular, e 7 testes de API. Testando, encontrei três defeitos, que já corrigi, e agora os testes avisam se algum deles voltar. Os cenários e os testes estão na pasta [`testes`](https://github.com/drissanabueno/exercicios-front-end/tree/main/testes).
+
+`HTML` `CSS` `JavaScript` `Playwright` · [código aberto](https://github.com/drissanabueno/exercicios-front-end) · acessibilidade 100 no Lighthouse
+
+### [TalentoTech](https://github.com/drissanabueno/exercicios-banco-de-dados)
+Banco de talentos de uma consultoria de recrutamento em tecnologia, modelado ao longo das quatro experiências práticas de Modelagem de Banco de Dados da Universidade Positivo. Parti do minimundo, desenhei o DER e normalizei até a 3FN, e o modelo passou de 5 para 8 tabelas. Depois criei o banco no MySQL e escrevi os scripts de criação, carga, consulta com JOIN, atualização e exclusão. Os dados são fictícios.
+
+`MySQL` `SQL` `Modelagem relacional` · código aberto
 
 ## 📚 Estudos e análises
 
@@ -55,7 +62,7 @@ Estudo de caso sobre ética em IA a partir da prisão injusta de Robert Williams
 
 ## 🛠️ Stack
 
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs) ![React](https://img.shields.io/badge/React-20232A?logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?logo=hubspot&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000?logo=vercel)
+![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs) ![React](https://img.shields.io/badge/React-20232A?logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?logo=hubspot&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000?logo=vercel)
 
 ## 📜 Certificações
 
