@@ -6,10 +6,10 @@ Construo sites, geradores de documentos e automações com IA pra operações co
 
 ## 🚀 Projetos em produção
 
-### [Gerador de Propostas Comerciais](https://gerador-proposta-api.vercel.app/)
-Aplicação web que gera propostas comerciais personalizadas: dashboard de gestão, editor com preview em tempo real e publicação de páginas, com autenticação de usuários.
+### Gerador de propostas comerciais com IA
+Aplicação full stack em TypeScript, com API em Node/Express e interface em React, que fiz como freelance para uma consultoria de CRM. Ela lê a transcrição da reunião com o cliente, extrai os dados e gera o business case pela API da Anthropic. Depois monta a proposta em HTML, com preview na tela, para revisar e baixar. A primeira versão de uma proposta levava de 1 a 2 dias e passou a sair em cerca de 2 minutos. A revisão final continuou sendo de uma pessoa.
 
-`React` `Vite` `Tailwind CSS` `API serverless` · código privado (projeto de cliente)
+`TypeScript` `Node.js` `Express` `React` `Tailwind CSS` `API da Anthropic` · código privado (projeto de cliente)
 
 
 <img width="1916" height="919" alt="print-codigo-gerador" src="https://github.com/user-attachments/assets/f7dcb161-8d09-4d59-ba90-6fe19787fad0" />
